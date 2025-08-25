@@ -1,0 +1,9 @@
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Intermediate\Build\Win64\UE4Editor\Development\BoyAdventureUSFX\Definitions.BoyAdventureUSFX.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Source\BoyAdventureUSFX/ObstaculoPinchos2.h
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Source\BoyAdventureUSFX\ObstaculoPinchos.h
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Source\BoyAdventureUSFX\Obstaculo.h
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Intermediate\Build\Win64\UE4Editor\Inc\BoyAdventureUSFX\Obstaculo.generated.h
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Intermediate\Build\Win64\UE4Editor\Inc\BoyAdventureUSFX\ObstaculoPinchos.generated.h
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Intermediate\Build\Win64\UE4Editor\Inc\BoyAdventureUSFX\ObstaculoPinchos2.generated.h

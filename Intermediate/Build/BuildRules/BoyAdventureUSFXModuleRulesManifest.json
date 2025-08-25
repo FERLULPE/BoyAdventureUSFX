@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\LUIS\\Documents\\Unreal Projects\\BoyAdventureUSFX\\Source\\BoyAdventureUSFX\\BoyAdventureUSFX.Build.cs",
+		"C:\\Users\\LUIS\\Documents\\Unreal Projects\\BoyAdventureUSFX\\Source\\BoyAdventureUSFX.Target.cs",
+		"C:\\Users\\LUIS\\Documents\\Unreal Projects\\BoyAdventureUSFX\\Source\\BoyAdventureUSFXEditor.Target.cs"
+	],
+	"EngineVersion": "4.27.2"
+}

@@ -1,0 +1,2 @@
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Intermediate\Build\Win64\UE4Editor\Development\BoyAdventureUSFX\Definitions.BoyAdventureUSFX.h
+C:\Users\LUIS\Documents\Unreal Projects\BoyAdventureUSFX\Source\BoyAdventureUSFX\BoyAdventureUSFX.h
